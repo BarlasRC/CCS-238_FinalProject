@@ -24,13 +24,13 @@ Run each binary target from the project root directory:
 ### 1. Matrix Multiplication
 
 ```bash
-cargo run --bin matrix
+cargo run --bin matrix_mult
 ```
 
 ### 2. Image Compression
 
 ```bash
-cargo run --bin compress
+cargo run --bin image_compress
 ```
 
 *Reads `src/random_dice.jpg` and generates `compressed_dice.jpg` in the project root. Feel free to delete the existing `compressed_dice.jpg` before running the command if you'd like to watch it recreate the file.*
