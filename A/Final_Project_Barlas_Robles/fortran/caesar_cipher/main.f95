@@ -1,9 +1,13 @@
+! Start Program
 program caesar_cipher
+    ! Implicit None = Avoids using Implicit Naming Scheme in Assigning Data Types (I-N Integer; A-H, O-Z Real/Float)
     implicit none
+    
+    ! Array of 256 Characters
     character(len=256) :: text, encrypted_text, decrypted_text
     integer :: shift
 
-    ! Sample input
+    ! Sample Input
     text = "Chicken Jockey"
     shift = 13
 
@@ -17,15 +21,18 @@ program caesar_cipher
     print '(A, A)', "Decrypted: ", trim(decrypted_text)
 
 contains
-
+    ! Function name(parameters) result(return parameters)
     function apply_caesar(input_str, key) result(output_str)
+        ! Assign Variable to Input
         character(len=*), intent(in) :: input_str
         integer, intent(in) :: key
+        ! Assign Variable to Output
         character(len=len(input_str)) :: output_str
         integer :: i, ascii_val, base
 
         output_str = input_str
 
+        ! Ceasar Functiom Loop
         do i = 1, len_trim(input_str)
             ascii_val = iachar(input_str(i:i))
 
@@ -39,5 +46,5 @@ contains
             end if
         end do
     end function apply_caesar
-
+! End Program
 end program caesar_cipher
